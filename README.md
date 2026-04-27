@@ -1,2 +1,7 @@
-# demo-a-r-odontologia-integral
-Demo web para A&amp; R Odontologia Integral — diseñada por eterlab.
+# A& R Odontologia Integral
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
